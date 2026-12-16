@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kingduke Books & Stationery — thoughtful books and desk essentials.">
+  <title>Kingduke Books & Stationery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="notice">Storefront preview · Account, checkout, and live delivery tracking need the separate store backend.</div>
+  <header class="header">
+    <a class="brand" href="#home"><span class="mark">K</span><span>KINGDUKE</span></a>
+    <nav><a href="#shop">Shop</a><a href="#shop" data-filter="books">Books</a><a href="#shop" data-filter="stationery">Stationery</a></nav>
+    <div class="header-actions"><button class="link-button" data-account>Sign in</button><button class="basket-button" data-basket>Basket <span id="basket-count">0</span></button></div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy"><p class="eyebrow">Curated books & stationery</p><h1>Stories to keep.<br><em>Tools to create.</em></h1><p>Discover books, notebooks, writing tools, and thoughtful desk pieces for everyday inspiration.</p><a class="button" href="#shop">Explore the collection <span>→</span></a></div>
+      <div class="hero-image"><img src="https://images.unsplash.com/photo-1495446815901-a7297e633e8d?auto=format&fit=crop&w=1400&q=88" onerror="this.onerror=null;this.src='assets/images/hero.svg'" alt="Warm, sunlit shelves of books"><div class="hero-note"><strong>Thoughtfully picked</strong><span>For curious minds</span></div></div>
+    </section>
+    <section class="shop" id="shop">
+      <div class="section-head"><div><p class="eyebrow">The collection</p><h2>Find your next favorite</h2></div><label class="search"><span class="sr-only">Search products</span><input id="search" type="search" placeholder="Search the collection"></label></div>
+      <div class="filters" aria-label="Product categories"><button class="filter active" data-filter="all">Everything</button><button class="filter" data-filter="books">Books</button><button class="filter" data-filter="stationery">Stationery</button><button class="filter" data-filter="desk">Desk accessories</button></div>
+      <div class="product-grid" id="products"></div>
+    </section>
+    <section class="story">
+      <div><p class="eyebrow">A little inspiration</p><h2>Make room for good ideas.</h2><p>Lovely tools and stories for your reading nook, your desk, and everywhere in between.</p></div>
+      <video id="store-film" controls preload="metadata" poster="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=85"><source id="remote-film" src="https://videos.pexels.com/video-files/853800/853800-hd_1920_1080_25fps.mp4" type="video/mp4">Your browser does not support video playback.</video>
+    </section>
+    <section class="backend-note"><p class="eyebrow">Coming online with the store backend</p><h2>Accounts, checkout & order tracking</h2><p>This public preview is hosted as a static site. Customer accounts, real orders, and live delivery tracking will work after the separate PHP/SQLite backend is deployed and connected.</p></section>
+  </main>
+  <footer><a class="brand" href="#home"><span class="mark">K</span><span>KINGDUKE</span></a><p>Books and beautiful things for thoughtful everyday moments.</p><span>Storefront preview</span></footer>
+  <dialog id="basket-dialog"><div class="dialog-head"><h2>Your basket</h2><button class="close" data-close aria-label="Close basket">×</button></div><div id="basket-items"></div><div class="basket-total"><span>Subtotal</span><strong id="basket-total">$0.00</strong></div><button class="button full" data-checkout>Continue to checkout</button><p class="dialog-hint">Checkout will be enabled when the store backend is connected.</p></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
